@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>152685 - Mohammed Ehssan Magableh | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <img src="https://via.placeholder.com/110x110.png?text=ME" alt="Profile" class="avatar"/>
+        <div>
+          <h1>Mohammed Ehssan <span class="surname">Magableh</span></h1>
+          <p class="sub">Cybersecurity — Fourth Year</p>
+          <p class="sid">SID: <strong>152685</strong></p>
+        </div>
+      </div>
+
+      <nav class="nav">
+        <button id="themeToggle" class="btn small">Toggle Dark/Light</button>
+        <a id="contactLink" class="btn outline">Contact Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container main-card">
+    <section class="intro card">
+      <h2>Welcome</h2>
+      <p>Hi — I'm Mohammed, a final-year Cybersecurity student focused on offensive and defensive security, digital forensics, and cloud security. This portfolio demonstrates my basic skills and contact form.</p>
+      <div class="mail-row">
+        <a href="mailto:mealmaqableh21@cit.just.edu.jo" class="mailto">mealmaqableh21@cit.just.edu.jo</a>
+      </div>
+    </section>
+
+    <section class="skills card">
+      <h2>Key Soft Skills</h2>
+      <ul class="skill-list">
+        <li>Teamwork</li>
+        <li>Analytical Thinking</li>
+        <li>Problem Solving</li>
+        <li>Communication</li>
+        <li>Adaptability</li>
+      </ul>
+    </section>
+
+    <section class="tools card">
+      <h2>Favorite Languages & Tools</h2>
+      <table>
+        <thead>
+          <tr><th>Tool / Language</th><th>Learn More</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Python</td>
+            <td><a href="https://www.python.org" target="_blank" rel="noopener">python.org</a></td>
+          </tr>
+          <tr>
+            <td>Wireshark</td>
+            <td><a href="https://www.wireshark.org" target="_blank" rel="noopener">wireshark.org</a></td>
+          </tr>
+          <tr>
+            <td>Metasploit</td>
+            <td><a href="https://www.metasploit.com" target="_blank" rel="noopener">metasploit.com</a></td>
+          </tr>
+          <tr>
+            <td>Linux (Bash)</td>
+            <td><a href="https://www.kernel.org" target="_blank" rel="noopener">kernel.org</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="vision card">
+      <h2>Where Do I See Myself in 4 Years?</h2>
+      <p>
+        In four years I see myself working as a cybersecurity professional specializing in penetration testing and cloud security. I want to gain certifications, lead red-team engagements, and contribute to incident response and digital forensics. I also aim to continue studying and possibly pursue postgraduate research to deepen technical expertise and help strengthen organizational security postures.
+      </p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© Mohammed E. Magableh — Student ID: 152685</p>
+      <p><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a> • Hosted with GitHub Pages (recommended)</p>
+    </div>
+  </footer>
+
+  <!-- Captcha Modal (triggered when clicking Contact) -->
+  <div id="captchaModal" class="modal hidden">
+    <div class="modal-content card">
+      <h3>Solve Captcha to open Contact Page</h3>
+      <p id="captchaQuestion" class="captcha-q"></p>
+      <input id="captchaAnswer" type="number" placeholder="Your answer" />
+      <div class="modal-actions">
+        <button id="captchaSubmit" class="btn">Submit</button>
+        <button id="captchaCancel" class="btn outline">Cancel</button>
+      </div>
+      <p class="small muted">Captcha is simple math (addition, multiplication, or integer division).</p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

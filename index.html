@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>152685 - Mohammed Ehssan Magableh</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="wrap">
+      <div class="left">
+        <img src="pic.jpg" alt="Profile" class="photo">
+        <div class="info">
+          <h1>Mohammed Ehssan Magableh</h1>
+          <p class="muted">Cybersecurity — Fourth Year</p>
+          <div class="sid">SID: <strong>152685</strong></div>
+        </div>
+      </div>
+
+      <div class="right">
+        <button id="themeBtn" class="plain">Toggle theme</button>
+        <a id="toContact" class="link">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="card">
+      <h2>Welcome</h2>
+      <p class="lead">Hello — I am Mohammed, a final-year Cybersecurity student interested in penetration testing, digital forensics and cloud security. This is a simple portfolio example.</p>
+      <p><a href="mailto:mealmaqableh21@cit.just.edu.jo" class="email">mealmaqableh21@cit.just.edu.jo</a></p>
+    </section>
+
+    <section class="card">
+      <h2>Key Soft Skills</h2>
+      <ul class="list">
+        <li>Teamwork</li>
+        <li>Analytical Thinking</li>
+        <li>Problem Solving</li>
+        <li>Communication</li>
+        <li>Adaptability</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>Favorite Languages & Tools</h2>
+      <table class="tbl">
+        <tr><th>Tool / Language</th><th>Link</th></tr>
+        <tr><td>Python</td><td><a href="https://www.python.org" target="_blank">python.org</a></td></tr>
+        <tr><td>Wireshark</td><td><a href="https://www.wireshark.org" target="_blank">wireshark.org</a></td></tr>
+        <tr><td>Metasploit</td><td><a href="https://www.metasploit.com" target="_blank">metasploit.com</a></td></tr>
+      </table>
+    </section>
+
+    <section class="card">
+      <h2>Where Do I See Myself in 4 Years?</h2>
+      <p>I aim to work as a cybersecurity professional focusing on penetration testing and cloud security. I plan to obtain industry certifications, participate in red-team work, and continue learning through postgraduate studies or professional training.</p>
+    </section>
+  </main>
+
+  <!-- Captcha modal -->
+  <div id="modal" class="modal hidden" aria-hidden="true">
+    <div class="box">
+      <h3>Solve simple captcha</h3>
+      <p id="q">—</p>
+      <input id="ans" type="number" placeholder="Your answer">
+      <div class="actions">
+        <button id="ok" class="btn">OK</button>
+        <button id="cancel" class="btn plain">Cancel</button>
+      </div>
+      <small class="muted">Simple math: +, ×, or integer ÷</small>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
